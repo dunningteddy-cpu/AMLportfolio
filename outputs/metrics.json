@@ -1,0 +1,85 @@
+{
+  "target_recall_on_validation": 0.95,
+  "legacy_rule_full_dataset": {
+    "total_transactions": 6362620,
+    "total_fraud": 8213,
+    "fraud_rate": 0.001290820448180152,
+    "flagged": 16,
+    "true_positives": 16,
+    "recall": 0.0019481310118105442,
+    "precision": 1.0,
+    "fraud_value_total": 12056415427.84,
+    "fraud_value_caught": 77785563.69
+  },
+  "test_period_results": {
+    "Legacy rule (isFlaggedFraud)": {
+      "threshold": 0.5,
+      "pr_auc": 0.013036615375941502,
+      "roc_auc": 0.5016209476309227,
+      "precision": 1.0,
+      "recall": 0.0032418952618453864,
+      "f1": 0.006462838677603778,
+      "alerts": 13,
+      "alerts_per_true_fraud": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 13,
+      "fp": 0,
+      "fn": 3997,
+      "tn": 404067,
+      "fraud_value_caught_pct": 0.011219829365098308
+    },
+    "Logistic regression (raw)": {
+      "threshold": 0.2992676231882024,
+      "pr_auc": 0.7157071696450945,
+      "roc_auc": 0.9756506925313189,
+      "precision": 0.131643709825528,
+      "recall": 0.8937655860349127,
+      "f1": 0.22948615335360972,
+      "alerts": 27225,
+      "alerts_per_true_fraud": 7.596261160714286,
+      "false_positive_rate": 0.0585076237356676,
+      "tp": 3584,
+      "fp": 23641,
+      "fn": 426,
+      "tn": 380426,
+      "fraud_value_caught_pct": 0.9695588820654356
+    },
+    "XGBoost (raw fields)": {
+      "threshold": 0.822449803352356,
+      "pr_auc": 0.9645347732484425,
+      "roc_auc": 0.9994920973915421,
+      "precision": 0.7875850690864096,
+      "recall": 0.9523690773067331,
+      "f1": 0.8621740602776837,
+      "alerts": 4849,
+      "alerts_per_true_fraud": 1.2697041110238283,
+      "false_positive_rate": 0.0025490822066637463,
+      "tp": 3819,
+      "fp": 1030,
+      "fn": 191,
+      "tn": 403037,
+      "fraud_value_caught_pct": 0.9981917809893311
+    },
+    "XGBoost (raw + engineered)": {
+      "threshold": 0.5942992568016052,
+      "pr_auc": 0.9995201375897608,
+      "roc_auc": 0.9997412027055314,
+      "precision": 1.0,
+      "recall": 0.9698254364089776,
+      "f1": 0.9846816052664894,
+      "alerts": 3889,
+      "alerts_per_true_fraud": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 3889,
+      "fp": 0,
+      "fn": 121,
+      "tn": 404067,
+      "fraud_value_caught_pct": 0.8385542253638073
+    }
+  },
+  "split_sizes": {
+    "train": 1951895,
+    "validation": 410437,
+    "test": 408077
+  }
+}
